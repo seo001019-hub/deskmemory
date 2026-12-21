@@ -1,0 +1,375 @@
+html {
+    margin: 0;
+    padding: 0;
+    position: relative;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    position: relative;
+}
+
+@media screen and (max-width: 1000px) {
+    body.index {
+        display: flex;
+        flex-direction: column;  
+        align-items: center;  
+        gap: 20px;
+        padding: 20px 0px 60px;
+        height: auto;
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+ 
+    body.index a {
+        position: static;
+        top: auto;
+        left: auto;
+        width: 80vw;
+        max-width: 400px;
+        height: auto;
+        display: block;
+    }
+
+    body.index img {
+        position: static;
+        top: auto;
+        left: auto;
+        width: 80vw;
+        max-width: 400px;
+        height: auto;
+        display: block;
+    }
+    body:not(.index) {
+        overflow: auto;
+        position: relative;
+    }
+}
+
+.item-tint {
+    position: absolute;
+    width: 300px;
+    height: auto;
+    top: 0px;
+    left: 10px;
+}
+
+
+.item-accessory {
+    position: absolute;
+    width: 300px;
+    height: auto;
+    top: 150px;
+    left: 0px;
+}
+
+.item-book {
+    position: absolute;
+    width: 300px;
+    height: auto;
+    top: 425px;
+    left: 10px;
+}
+
+.item-calender {
+    position: absolute;
+    width: 250px;
+    height: auto;
+    top: 17px;
+    left: 350px;
+}
+
+.item-pouch {
+    position: absolute;
+    width: 500px;
+    height: auto;
+    top: 0px;
+    left: 650px;
+}
+
+.item-poster {
+    position: absolute;
+    width: 500px;
+    height: auto;
+    top: 17px;
+    left: 1180px;
+}
+
+.item-laptop {
+    position: absolute;
+    width: 750px;
+    height: auto;
+    top: 350px;
+    left: 350px;
+}
+
+.item-pen {
+    position: absolute;
+    width: 300px;
+    height: auto;
+    top: 459px;
+    left: 1054px;
+}
+
+.item-wallet {
+    position: absolute;
+    width: 300px;
+    height: auto;
+    top: 408px;
+    left: 1292px;
+}
+
+.item-coaster {
+    position: absolute;
+    width: 300px;
+    height: auto;
+    top: 620px;
+    left: 1300px;
+}
+
+
+.poster_memory {
+    position: absolute;
+    width: 1707px;
+    height: auto;
+    top: 0px;
+    left: 0px;
+    z-index: 1;
+}
+
+.posterpage {
+    position: absolute;
+    width: 700px;
+    height: auto;
+    top: 250px;
+    left: 500px;
+    z-index: 10;
+}
+
+.coaster_memory {
+    position: absolute;
+    width: 1707px;
+    height: auto;
+    top: 0px;
+    left: 0px;
+    z-index: 1;
+}
+.coasterpage {
+    position: absolute;
+    width: 600px;
+    height: auto;
+    top: 150px;
+    left: 550px;
+    z-index: 10;
+}
+
+.book_memory {
+    position: absolute;
+    width: 1707px;
+    height: auto;
+    top: 0px;
+    left: 0px;
+    z-index: 1;
+}
+
+.bookpage {
+    position: absolute;
+    width: 450px;
+    height: auto;
+    top: 100px;
+    left: 600px;
+    z-index: 10;
+}
+
+.calender_memory {
+    position: absolute;
+    width: 1707px;
+    height: auto;
+    top: 0px;
+    left: 0px;
+    z-index: 1;
+}
+
+.calenderpage {
+    position: absolute;
+    width: 400px;
+    height: auto;
+    top: 200px;
+    left: 620px;
+    z-index: 10;
+}
+
+.pouch_memory {
+    position: absolute;
+    width: 1707px;
+    height: auto;
+    top: 0px;
+    left: 0px;
+    z-index: 1;
+}
+
+.pouchpage {
+    position: absolute;
+    width: 900px;
+    height: auto;
+    top: 180px;
+    left: 400px;
+    z-index: 10;
+}
+
+.laptop_memory {
+    position: absolute;
+    width: 1707px;
+    height: auto;
+    top: 0px;
+    left: 0px;
+    z-index: 1;
+}
+
+.laptoppage {
+    position: absolute;
+    width: 900px;
+    height: auto;
+    top: 85px;
+    left: 400px;
+    z-index: 10;
+}
+
+.accessory_memory {
+    position: absolute;
+    width: 1707px;
+    height: auto;
+    top: 0px;
+    left: 0px;
+    z-index: 1;
+}
+
+.accessorypage {
+    position: absolute;
+    width: 700px;
+    height: auto;
+    top: 100px;
+    left: 450px;
+    z-index: 10;
+}
+
+.pen_memory {
+    position: absolute;
+    width: 1707px;
+    height: auto;
+    top: 0px;
+    left: 0px;
+    z-index: 1;
+}
+
+.penpage {
+    position: absolute;
+    width: 600px;
+    height: auto;
+    top: 85px;
+    left: 550px;
+    z-index: 10;
+}
+
+.tint_memory {
+    position: absolute;
+    width: 1707px;
+    height: auto;
+    top: 0px;
+    left: 0px;
+    z-index: 1;
+}
+
+.tintpage {
+    position: absolute;
+    width: 900px;
+    height: auto;
+    top: 280px;
+    left: 450px;
+    z-index: 10;
+}
+
+.wallet_memory {
+    position: absolute;
+    width: 1707px;
+    height: auto;
+    top: 0px;
+    left: 0px;
+    z-index: 1;
+}
+
+.walletpage {
+    position: absolute;
+    width: 700px;
+    height: auto;
+    top: 200px;
+    left: 500px;
+    z-index: 10;
+}
+
+.item-accessory,
+.item-book,
+.item-calender,
+.item-coaster,
+.item-laptop,
+.item-pen,
+.item-poster,
+.item-pouch,
+.item-tint,
+.item-wallet {
+    cursor: pointer;
+}
+
+body.index:has(a:hover, > img:hover) a:not(:hover) img,
+body.index:has(a:hover, > img:hover) > img:not(:hover) {
+    filter: brightness(0.5);
+}
+
+@media screen and (min-width: 900px) and (max-width: 1700px) {
+    .posterpage,
+    .coasterpage,
+    .bookpage,
+    .calenderpage,
+    .pouchpage,
+    .laptoppage,
+    .accessorypage,
+    .penpage,
+    .tintpage,
+    .walletpage {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        margin: 0;
+        width: 80vw;
+        height: auto;
+        max-height: 80vh;
+        object-fit: contain;
+        z-index: 10;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .posterpage,
+    .coasterpage,
+    .bookpage,
+    .calenderpage,
+    .pouchpage,
+    .laptoppage,
+    .accessorypage,
+    .penpage,
+    .tintpage,
+    .walletpage  {
+         position: fixed;
+         top: 50%;
+         left: 50%;
+         transform: translate(-50%, -50%);
+         margin: 0;
+         width: 60vw;
+         height: auto;
+         max-height: 60vh;
+         object-fit: contain;
+         z-index: 10;
+    }
+}
